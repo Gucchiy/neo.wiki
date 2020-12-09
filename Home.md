@@ -7,4 +7,4 @@ Welcome to the neo wiki!
 リンク
 * [WordPressに出力したKintoneのRich Text form のHTMLタグ解析結果](https://github.com/Gucchiy/neo/wiki/WordPress%E3%81%AB%E5%87%BA%E5%8A%9B%E3%81%97%E3%81%9FKintone%E3%81%AERich-Text-form-%E3%81%AEHTML%E3%82%BF%E3%82%B0%E8%A7%A3%E6%9E%90%E7%B5%90%E6%9E%9C)
 * [サイト コンテンツ 要求事項](https://github.com/Gucchiy/neo/wiki/%E3%82%B5%E3%82%A4%E3%83%88-%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84-%E8%A6%81%E6%B1%82%E4%BA%8B%E9%A0%85)
-* [12-23 実装予定](https://github.com/Gucchiy/neo/wiki/12-24-%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%99%82%E3%81%AE%E5%AE%9F%E8%A3%85%E4%BA%8B%E9%A0%85)
+* [12月23日 実装事項](https://github.com/Gucchiy/neo/wiki/12-24-%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%99%82%E3%81%AE%E5%AE%9F%E8%A3%85%E4%BA%8B%E9%A0%85)
