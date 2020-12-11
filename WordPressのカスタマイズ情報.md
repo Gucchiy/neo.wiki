@@ -9,3 +9,6 @@ https://www.youtube.com/watch?v=M8op7dZzOOQ
 
 #34 WP ZoomUP 新春スペシャル 100%GPLテーマ作者大集合！
 https://www.youtube.com/watch?v=GPJSbRqGENI
+
+WordPress初心者開発者向け フィルターフックとアクションフック入門
+https://qiita.com/kurudrive/items/11c164c05bf0dba66920
