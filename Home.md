@@ -5,6 +5,8 @@ Welcome to the neo wiki!
 * WP にポストされた entry の作者は常に NEO投稿 になります。投稿者は WP Template に表示されないため、WP 管理画面でのみ表示されます。
 * Kintone で記事を書いた際、「保存」ではなく「提出」をしないとチーフ承認に進みません。ご注意ください。
 * アイキャッチ画像が表示されないケースがもしあった場合はご連絡ください。（[関連 #31](https://github.com/Gucchiy/neo/issues/31)）
+* WP admin 画面から、「メディアライブラリ」を選択すると、左側1列縦で小さく Failed to initialize plugin: LoosButtons と表示される既知の問題がある。（[関連 #29-1](https://github.com/Gucchiy/neo/issues/29#issue-765206175)）
+* WP admin 画面上部、「カスタマイザー」→ 「メニュー」のページ一覧に「旧エディター」と出るが、表示だけで不具合にはつながらない。（[関連 #29-2](https://github.com/Gucchiy/neo/issues/29#issuecomment-744128179)）
 
 リンク
 * [WordPressに出力したKintoneのRich Text form のHTMLタグ解析結果](https://github.com/Gucchiy/neo/wiki/WordPress%E3%81%AB%E5%87%BA%E5%8A%9B%E3%81%97%E3%81%9FKintone%E3%81%AERich-Text-form-%E3%81%AEHTML%E3%82%BF%E3%82%B0%E8%A7%A3%E6%9E%90%E7%B5%90%E6%9E%9C)
