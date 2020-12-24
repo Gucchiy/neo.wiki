@@ -12,3 +12,6 @@ https://www.youtube.com/watch?v=GPJSbRqGENI
 
 WordPress初心者開発者向け フィルターフックとアクションフック入門
 https://qiita.com/kurudrive/items/11c164c05bf0dba66920
+
+配色生成サービス
+https://coolors.co/9cbb1c-f5b2b2-754f44-4d6cfa-829191
